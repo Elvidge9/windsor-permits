@@ -1426,5 +1426,101 @@
     "contractor": "",
     "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Sep%202026.pdf",
     "scraped_at": "2026-10-19T17:30:32.354955+00:00"
+  },
+  {
+    "permit_number": "2026 034540",
+    "issue_date": "2026-10-05",
+    "permit_type": "Residential",
+    "category": "New Construction",
+    "project_address": "2150 DAYTONA AVE, Unit",
+    "description": "DETACHED DWELLING WITH FRONT PORCH",
+    "valuation": 532850.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026.pdf",
+    "scraped_at": "2026-11-16T21:02:09.940081+00:00"
+  },
+  {
+    "permit_number": "2026 034543",
+    "issue_date": "2026-10-05",
+    "permit_type": "Residential",
+    "category": "New Construction",
+    "project_address": "2152 DAYTON A AVE, U nit 1",
+    "description": "DETACHED DWELLING WITH FRONT PORCH",
+    "valuation": 532850.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026.pdf",
+    "scraped_at": "2026-11-16T21:02:09.940081+00:00"
+  },
+  {
+    "permit_number": "2026 039237",
+    "issue_date": "2026-10-06",
+    "permit_type": "Residential",
+    "category": "ADU",
+    "project_address": "2200 DAYTONA AVE UNIT 3",
+    "description": "STOREY DETACHED ADDITIONAL",
+    "valuation": 260760.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026.pdf",
+    "scraped_at": "2026-11-16T21:02:09.940081+00:00"
+  },
+  {
+    "permit_number": "2026 039245",
+    "issue_date": "2026-10-06",
+    "permit_type": "Residential",
+    "category": "ADU",
+    "project_address": "2198 DAYTONA AVE UNIT 3",
+    "description": "DETACHED ADDITIONAL DWELLING UNIT",
+    "valuation": 260760.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026.pdf",
+    "scraped_at": "2026-11-16T21:02:09.940081+00:00"
+  },
+  {
+    "permit_number": "2026 034467",
+    "issue_date": "2026-10-07",
+    "permit_type": "Residential",
+    "category": "New Construction",
+    "project_address": "2263 (2267) LOUIS AVE, Unit",
+    "description": "DWELLING WITH ATTACHED GARAGE,",
+    "valuation": 350000.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026.pdf",
+    "scraped_at": "2026-11-16T21:02:09.940081+00:00"
+  },
+  {
+    "permit_number": "2026 039238",
+    "issue_date": "2026-10-19",
+    "permit_type": "Residential",
+    "category": "ADU",
+    "project_address": "2176 DAYTONA AVE UNIT 3",
+    "description": "STOREY DETACHED ADDITIONAL",
+    "valuation": 283580.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026.pdf",
+    "scraped_at": "2026-11-16T21:02:09.940081+00:00"
+  },
+  {
+    "permit_number": "2026 039244",
+    "issue_date": "2026-10-19",
+    "permit_type": "Residential",
+    "category": "ADU",
+    "project_address": "2174 DAYTONA AVE, Unit 3",
+    "description": "STOREY DETACHED ADDITIONAL",
+    "valuation": 283580.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026.pdf",
+    "scraped_at": "2026-11-16T21:02:09.940081+00:00"
+  },
+  {
+    "permit_number": "2026 036505",
+    "issue_date": "2026-10-22",
+    "permit_type": "Residential",
+    "category": "New Construction",
+    "project_address": "515 RANDOLPH AVE, Unit",
+    "description": "DWELLING WITH (2) ADDITIONAL DWELLING",
+    "valuation": 1206432.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026.pdf",
+    "scraped_at": "2026-11-16T21:02:09.940081+00:00"
   }
 ]

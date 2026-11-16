@@ -118,7 +118,15 @@
     "2026 030430",
     "2026 031252",
     "2026 031294",
-    "2026 031978"
+    "2026 031978",
+    "2026 034467",
+    "2026 034540",
+    "2026 034543",
+    "2026 036505",
+    "2026 039237",
+    "2026 039238",
+    "2026 039244",
+    "2026 039245"
   ],
   "processed_reports": {
     "https://www.citywindsor.ca/documents/residents/building/building-information/Development%20Services%20Dashboard%20Public%202026%20-%20January.pdf": {
@@ -234,7 +242,19 @@
       "parsed_rows": 232,
       "matched_rows": 73,
       "last_fetched": "2026-10-19T17:30:32.366709+00:00"
+    },
+    "https://www.citywindsor.ca/documents/residents/building/building-information/Development%20Services%20Dashboard%20Public%202026%20-%20October.pdf": {
+      "sha256": "caed1af15669ddd70e32ff46672a2d1208039aa0ad32bd8c11c04868a1d7b0b2",
+      "parsed_rows": 0,
+      "matched_rows": 0,
+      "last_fetched": "2026-11-16T21:00:53.743191+00:00"
+    },
+    "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026.pdf": {
+      "sha256": "293eeb79a0ead817a93694425fd3f437f2ac7e50e9022fa477dc241eeb715e9f",
+      "parsed_rows": 248,
+      "matched_rows": 81,
+      "last_fetched": "2026-11-16T21:02:09.951188+00:00"
     }
   },
-  "last_run": "2026-11-09T21:27:58.956381+00:00"
+  "last_run": "2026-11-16T21:02:09.954260+00:00"
 }
