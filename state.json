@@ -122,6 +122,8 @@
     "2026 034467",
     "2026 034540",
     "2026 034543",
+    "2026 035873",
+    "2026 035874",
     "2026 036505",
     "2026 039237",
     "2026 039238",
@@ -254,7 +256,19 @@
       "parsed_rows": 248,
       "matched_rows": 81,
       "last_fetched": "2026-11-16T21:02:09.951188+00:00"
+    },
+    "https://www.citywindsor.ca/documents/residents/building/building-information/Development%20Services%20Dashboard%20Public%20September%20-%202026.pdf": {
+      "sha256": "a494d8c117c30d8d9243c635cfc8345de0b7e52ab1f73eee69e674f7576bf07d",
+      "parsed_rows": 0,
+      "matched_rows": 0,
+      "last_fetched": "2026-11-23T22:37:48.326943+00:00"
+    },
+    "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026%20fixed.pdf": {
+      "sha256": "acd85d203efda84cf818660659d7e552159f8329df8814a64496e4c14e631b5a",
+      "parsed_rows": 268,
+      "matched_rows": 77,
+      "last_fetched": "2026-11-23T22:39:05.656794+00:00"
     }
   },
-  "last_run": "2026-11-16T21:02:09.954260+00:00"
+  "last_run": "2026-11-23T22:39:05.659366+00:00"
 }

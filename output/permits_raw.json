@@ -1522,5 +1522,29 @@
     "contractor": "",
     "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026.pdf",
     "scraped_at": "2026-11-16T21:02:09.940081+00:00"
+  },
+  {
+    "permit_number": "2026 035874",
+    "issue_date": "2026-10-16",
+    "permit_type": "Residential",
+    "category": "ADU",
+    "project_address": "1208 HIGH ST, Unit PERMIT REQUIRED FOR ANY ADDITIONAL DWELLING UNITS***",
+    "description": "",
+    "valuation": 350598.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026%20fixed.pdf",
+    "scraped_at": "2026-11-23T22:39:05.643549+00:00"
+  },
+  {
+    "permit_number": "2026 035873",
+    "issue_date": "2026-10-16",
+    "permit_type": "Residential",
+    "category": "ADU",
+    "project_address": "1206 HIGH ST, Unit PERMIT REQUIRED FOR ANY ADDITIONAL DWELLING UNITS***",
+    "description": "",
+    "valuation": 350598.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026%20fixed.pdf",
+    "scraped_at": "2026-11-23T22:39:05.643549+00:00"
   }
 ]
