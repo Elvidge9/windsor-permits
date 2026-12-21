@@ -1546,5 +1546,29 @@
     "contractor": "",
     "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Oct%202026%20fixed.pdf",
     "scraped_at": "2026-11-23T22:39:05.643549+00:00"
+  },
+  {
+    "permit_number": "2025 047794",
+    "issue_date": "2026-11-17",
+    "permit_type": "Residential",
+    "category": "ADU",
+    "project_address": "4463 WYANDOTTE ST E FOR ANY ADDITIONAL DWELLING UNITS***",
+    "description": "",
+    "valuation": 631398.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Nov%202026.pdf",
+    "scraped_at": "2026-12-21T20:15:21.131365+00:00"
+  },
+  {
+    "permit_number": "2025 047114",
+    "issue_date": "2026-11-17",
+    "permit_type": "Residential",
+    "category": "ADU",
+    "project_address": "4461 WYANDOTTE ST E FOR ANY ADDITIONAL DWELLING UNITS***",
+    "description": "",
+    "valuation": 631398.0,
+    "contractor": "",
+    "source_report": "https://www.citywindsor.ca/documents/residents/building/building-information/Major%20Construction%20Report%20Jan%20-%20Nov%202026.pdf",
+    "scraped_at": "2026-12-21T20:15:21.131365+00:00"
   }
 ]
